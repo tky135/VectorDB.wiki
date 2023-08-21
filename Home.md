@@ -3,8 +3,6 @@
 
 ### ANN benchmarks
 
->  Pareto frontier. No throughput(?)
-
 Plots: https://ann-benchmarks.com/
 
 Github: https://github.com/erikbern/ann-benchmarks/
