@@ -25,7 +25,7 @@ Fast Accurate Billion-point Nearest Neighbor Search on a Single Node
 
 1. Basically putting NSG to SSDs and design optimization techniques. 
 2. Add a tunable parameter $\alpha$ to the pruning procedure during index build to allow for farther connections(denser graph, less hops when searching)
-3. Store the full-precision vectors along with the neighbors in the same 4 KB page. Piggyback the full precision vectors so that we can use full-precision vectors for re-ranking in the $L $ vectors returned. 
+3. Store the full-precision vectors along with the neighbors in the same 4 KB page. Piggyback the full precision vectors so that we can use full-precision vectors for re-ranking in the $L$ vectors returned. 
 4. Problem: can’t put all full-precision vectors in memory when building the graph. Solution: get overlapping k-means clusters, build graph for each cluster and take union of the graph edges. 
 5. “beam search”. To utilize the SSD bandwidth, expand a number of vertices in one SSD fetch.
 6. cache frequently used vertices in memory. 
