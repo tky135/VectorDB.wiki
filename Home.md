@@ -113,6 +113,14 @@ Github: https://github.com/erikbern/ann-benchmarks/
 
 - 2019, CIKM, Microsoft AI and Research, https://dl.acm.org/doi/10.1145/3357384.3357938
 
+##### Learned 2D
+
+- Effectively Learning Spatial Indices
+
+- 2020, VLDB, The University of Melbourne, https://dl.acm.org/doi/10.14778/3407790.3407829
+
+- [Summary](https://github.com/tky135/VectorDB/wiki/Learned_Spatial_Indices)
+
 ### Vector Quantization or Compression
 
 ### Other
